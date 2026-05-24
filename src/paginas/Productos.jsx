@@ -330,6 +330,7 @@ if (busqueda.trim() !== '') {
                 <thead>
                   <tr>
                     <th>ID</th>
+                    <th>Imagen</th>
                     <th>Producto</th>
                     <th>Precio</th>
                     <th>Stock</th>
@@ -353,8 +354,22 @@ if (busqueda.trim() !== '') {
 
                       <tr key={producto.id}>
 
-                        <td>
+                       <td>
                           {producto.id}
+                        </td>
+
+                        <td>
+                          <img
+                            src={producto.imagen || 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><rect width="60" height="60" fill="%23f0f0f0"/><text x="50%25" y="50%25" dominant-baseline="middle" text-anchor="middle" font-size="10" fill="%23999">Sin imagen</text></svg>'}
+                            alt={producto.nombre}
+                            style={{
+                              width: '60px',
+                              height: '60px',
+                              objectFit: 'cover',
+                              borderRadius: '8px',
+                              border: '1px solid #e0e0e0'
+                            }}
+                          />
                         </td>
 
                         <td>

@@ -277,19 +277,44 @@ Stock: ${nuevoProducto.stock}
 
     lector.onloadend = () => {
 
-      setFormData((prev) => ({
-        ...prev,
-        imagen: lector.result
-      }));
+      const img = new Image();
 
-      setPreviewUrl(lector.result);
+      img.onload = () => {
 
-      setImagenValida(true);
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+
+        const MAX = 400;
+        let ancho = img.width;
+        let alto = img.height;
+
+        if (ancho > alto) {
+          if (ancho > MAX) { alto = (alto * MAX) / ancho; ancho = MAX; }
+        } else {
+          if (alto > MAX) { ancho = (ancho * MAX) / alto; alto = MAX; }
+        }
+
+        canvas.width = ancho;
+        canvas.height = alto;
+        ctx.drawImage(img, 0, 0, ancho, alto);
+
+        const imagenComprimida = canvas.toDataURL('image/jpeg', 0.7);
+
+        setFormData((prev) => ({
+          ...prev,
+          imagen: imagenComprimida
+        }));
+
+        setPreviewUrl(imagenComprimida);
+
+        setImagenValida(true);
+      };
+
+      img.src = lector.result;
     };
 
     lector.readAsDataURL(archivo);
   };
-
 
   // =========================
   // ACTUALIZADO
@@ -663,8 +688,7 @@ Stock: ${nuevoProducto.stock}
                         <img
                           src={
                             previewUrl ||
-                            'https://via.placeholder.com/300x300?text=Vista+Previa'
-                          }
+                                'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><rect width="300" height="300" fill="%23f0f0f0"/><text x="50%25" y="50%25" dominant-baseline="middle" text-anchor="middle" font-size="16" fill="%23999">Sin imagen</text></svg>'                          }
                           alt="Vista previa"
                           className="imagen-preview"
                           onError={handleImageError}

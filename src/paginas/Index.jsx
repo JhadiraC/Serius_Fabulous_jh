@@ -362,8 +362,7 @@ const Index = () => {
                         <img
                           src={
                             producto.imagen ||
-                            'https://via.placeholder.com/50'
-                          }
+                             'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><rect width="300" height="300" fill="%23f0f0f0"/><text x="50%25" y="50%25" dominant-baseline="middle" text-anchor="middle" font-size="16" fill="%23999">Sin imagen</text></svg>'                          }
                           alt={producto.nombre}
                         />
 
