@@ -6,12 +6,13 @@ import Login from './paginas/Login';
 import EditarProducto from './paginas/EditarProducto';
 import Productos from './paginas/Productos';
 import RegistrarProducto from './paginas/RegistrarProducto';
-import Reportes from './paginas/Reportes'; // <--- 1. IMPORTAR
+import Reportes from './paginas/Reportes';
+import RutaProtegida from './paginas/components/RutaProtegida';
 
 function App() {
   const [usuario] = useState(() => {
-    const usuarioGuardado = localStorage.getItem('usuarioActivo');
-    return usuarioGuardado ? JSON.parse(usuarioGuardado) : null;
+    const u = localStorage.getItem('usuarioActivo');
+    return u ? JSON.parse(u) : null;
   });
 
   if (!usuario) {
@@ -21,14 +22,11 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Index />} />
-        <Route path="/productos" element={<Productos />} />
-        <Route path="/registrar-producto" element={<RegistrarProducto />} />
-        
-        {/* 2. AGREGAR LA RUTA */}
-        <Route path="/reportes" element={<Reportes />} />
-        
-        <Route path="/editar" element={<EditarProducto />} />
+        <Route path="/" element={<RutaProtegida><Index /></RutaProtegida>} />
+        <Route path="/productos" element={<RutaProtegida><Productos /></RutaProtegida>} />
+        <Route path="/registrar-producto" element={<RutaProtegida><RegistrarProducto /></RutaProtegida>} />
+        <Route path="/reportes" element={<RutaProtegida><Reportes /></RutaProtegida>} />
+        <Route path="/editar" element={<RutaProtegida><EditarProducto /></RutaProtegida>} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
     </BrowserRouter>

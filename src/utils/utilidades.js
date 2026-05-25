@@ -102,3 +102,17 @@ export const analizarInventarioCompleto = (productos) => {
         stockTotal: productos.reduce((sum, p) => sum + p.stock, 0),
     };
 };
+
+// src/utils/utilidades.js
+
+// ====== 8. PERMISOS POR ROL ======
+export const PERMISOS_POR_ROL = {
+  Administrador: ['/', '/productos', '/registrar-producto', '/reportes', '/editar'],
+  Vendedor: ['/', '/productos', '/registrar-producto', '/editar'],
+  Almacenero:    ['/', '/productos', '/reportes'],
+};
+
+export const tienePermiso = (rol, ruta) => {
+  const permitidas = PERMISOS_POR_ROL[rol] || [];
+  return permitidas.includes(ruta);
+};

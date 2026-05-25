@@ -1,13 +1,14 @@
 // src/paginas/Index.jsx
 
 import React, { useEffect, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import Cabeza from './components/Cabeza';
 import { categorias, obtenerProductosIniciales } from '../data/data';
 
 const Index = () => {
 
   const navigate = useNavigate();
+  const location = useLocation();
 
   // ================================
   // Actualizado - Obtener productos
@@ -29,6 +30,15 @@ const Index = () => {
     }
 
   }, [navigate]);
+
+    // ================================
+  // NUEVO - Mensaje acceso denegado 
+  // ================================
+  useEffect(() => {
+    if (location.state?.accesoDenegado) {
+      alert('No tienes permisos para acceder a esa página.');
+    }
+  }, [location.state]);
 
   // ================================
   // Actualizado - Usuario activo

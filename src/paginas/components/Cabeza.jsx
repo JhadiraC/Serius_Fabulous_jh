@@ -1,20 +1,34 @@
 // src/paginas/components/Cabeza.jsx
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom'; // <--- IMPORTANTE
-import logo from '../../assets/logo-saga.png'; 
+import { Link, useLocation } from 'react-router-dom';
+import logo from '../../assets/logo-saga.png';
+import { tienePermiso } from '../../utils/utilidades';
+
+const LINKS_NAV = [
+  { ruta: '/',                    etiqueta: 'Dashboard' },
+  { ruta: '/productos',           etiqueta: 'Productos' },
+  { ruta: '/registrar-producto',  etiqueta: 'Registrar Producto' },
+  { ruta: '/reportes',            etiqueta: 'Reportes' },
+];
 
 const Cabeza = () => {
+  const location = useLocation();
   const [usuario] = useState(() => {
-    const usuarioActivo = localStorage.getItem('usuarioActivo');
-    return usuarioActivo ? JSON.parse(usuarioActivo) : { nombre: 'Invitado', rol: 'N/A' };
+    const u = localStorage.getItem('usuarioActivo');
+    return u ? JSON.parse(u) : { nombre: 'Invitado', rol: 'N/A' };
   });
 
   const cerrarSesion = () => {
     if (window.confirm('¿Está seguro que desea cerrar sesión?')) {
       localStorage.removeItem('usuarioActivo');
-      window.location.reload(); 
+      window.location.reload();
     }
   };
+
+  // Filtrar solo los links que el rol puede ver
+  const linksFiltrados = LINKS_NAV.filter(link =>
+    tienePermiso(usuario.rol, link.ruta)
+  );
 
   return (
     <>
@@ -39,11 +53,16 @@ const Cabeza = () => {
 
       <nav className="nav">
         <ul>
-          {/* USAMOS Link EN LUGAR DE a href */}
-          <li><Link to="/">Dashboard</Link></li>
-          <li><Link to="/productos">Productos</Link></li>
-          <li><Link to="/registrar-producto">Registrar Producto</Link></li>
-          <li><Link to="/reportes">Reportes</Link></li>
+          {linksFiltrados.map(link => (
+            <li key={link.ruta}>
+              <Link
+                to={link.ruta}
+                className={location.pathname === link.ruta ? 'activo' : ''}
+              >
+                {link.etiqueta}
+              </Link>
+            </li>
+          ))}
         </ul>
       </nav>
     </>
