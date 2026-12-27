@@ -1,7 +1,6 @@
 // src/paginas/components/Cabeza.jsx
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import logo from '../../assets/logo-saga.png';
 import { tienePermiso } from '../../utils/utilidades';
 
 const LINKS_NAV = [
@@ -35,9 +34,8 @@ const Cabeza = () => {
       <header className="header">
         <div className="header-content">
           <div className="empresa-header">
-            <img src={logo} alt="Saga Falabella" className="logo-empresa" />
             <div className="empresa-texto">
-              <h1>SAGA FALABELLA</h1>
+              <h1>SeriusFabulous</h1>
               <p>Sistema de Gestión de Inventario</p>
             </div>
           </div>

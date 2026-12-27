@@ -1,5 +1,5 @@
 /* ========================================
-   ESTILOS PARA PRODUCTOS – SAGA FALABELLA
+   ESTILOS PARA PRODUCTOS – SERIUSFABULOUS
    ======================================== */
 
 /* Filas de productos */
@@ -8,7 +8,7 @@
 }
 
 #tablaProductos tbody tr:hover {
-    background-color: #e6f4ec; 
+    background-color: #eff6ff; 
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(0,0,0,0.08);
 }
@@ -23,7 +23,7 @@
 /* Contador de productos */
 #contadorProductos {
     animation: fadeIn 0.6s ease;
-    color: #008542;
+    color: #1d4ed8;
     font-weight: 600;
 }
 
@@ -43,8 +43,8 @@
 input[type="text"]:focus,
 select:focus {
     outline: none;
-    border-color: #008542;
-    box-shadow: 0 0 0 4px rgba(0,133,66,0.15);
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.15);
 }
 
 /* Imagen del producto dentro de tabla */
@@ -108,8 +108,8 @@ select:focus {
 
 /* Estado disponible */
 .badge-success {
-    background-color: #e6f4ec;
-    color: #008542;
+    background-color: #eff6ff;
+    color: #1d4ed8;
 }
 /* ========================================
    BUSCADOR DE PRODUCTOS - MODERNO
@@ -140,17 +140,17 @@ select:focus {
 
 /* Hover */
 .buscador-container input:hover {
-    border-color: #008542;
+    border-color: #1d4ed8;
     transform: translateY(-1px);
 }
 
 /* Focus */
 .buscador-container input:focus {
     outline: none;
-    border-color: #008542;
+    border-color: #1d4ed8;
     box-shadow:
-        0 0 0 4px rgba(0,133,66,0.15),
-        0 6px 18px rgba(0,133,66,0.10);
+        0 0 0 4px rgba(29, 78, 216, 0.15),
+        0 6px 18px rgba(29, 78, 216, 0.10);
     transform: translateY(-2px);
 }
 

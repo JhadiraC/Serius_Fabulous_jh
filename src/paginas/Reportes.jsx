@@ -150,7 +150,7 @@ const Reportes = () => {
 
           <button
             onClick={exportarReporte}
-            className="btn btn-dark"
+            className="btn btn-danger"
           >
             <i className="bi bi-download me-2"></i>
             Exportar Reporte
@@ -193,13 +193,13 @@ const Reportes = () => {
               <div className="col-md-3">
                 <div className="p-4 border rounded bg-light h-100">
 
-                  <i className="bi bi-cash-stack fs-1 text-success"></i>
+                  <i className="bi bi-cash-stack fs-1 text-primary"></i>
 
                   <p className="text-muted mt-2 mb-1">
                     Valor Total
                   </p>
 
-                  <h2 className="fw-bold text-success">
+                  <h2 className="fw-bold text-primary">
                     S/ {stats.valorTotal.toFixed(2)}
                   </h2>
 
@@ -458,7 +458,7 @@ const Reportes = () => {
 
             <div className="card h-100 shadow-sm">
 
-              <div className="card-header bg-success text-white">
+              <div className="card-header bg-primary text-white">
                 Top 5 Mayor Stock
               </div>
 
@@ -479,7 +479,7 @@ const Reportes = () => {
                       )}
                     </span>
 
-                    <span className="badge bg-success rounded-pill">
+                    <span className="badge bg-primary rounded-pill">
                       {producto.stock} unid.
                     </span>
 
@@ -557,7 +557,7 @@ const Reportes = () => {
                 {stockBajo.length === 0 &&
                   agotados.length === 0 && (
 
-                  <div className="alert alert-success text-center mb-0">
+                  <div className="alert alert-primary text-center mb-0">
                     Todo el inventario está en buen estado
                   </div>
 

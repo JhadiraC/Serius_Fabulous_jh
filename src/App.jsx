@@ -20,7 +20,7 @@ function App() {
   }
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/SeriusFabulous/">
       <Routes>
         <Route path="/" element={<RutaProtegida><Index /></RutaProtegida>} />
         <Route path="/productos" element={<RutaProtegida><Productos /></RutaProtegida>} />

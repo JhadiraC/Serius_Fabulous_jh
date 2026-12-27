@@ -196,7 +196,7 @@ const manejarImagenLocal = (e) => {
     }
 
     return {
-      clase: 'bg-success',
+      clase: 'bg-primary',
       texto: 'Disponible'
     };
   };
@@ -347,7 +347,7 @@ const manejarImagenLocal = (e) => {
         <div className="container mt-5 text-center">
 
           <div
-            className="spinner-border text-success"
+            className="spinner-border text-primary"
             role="status"
           >
             <span className="visually-hidden">

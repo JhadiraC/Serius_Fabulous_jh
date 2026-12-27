@@ -1,15 +1,15 @@
 /* ========================================
-   LOGIN - SAGA FALABELLA
+   LOGIN - SERIUSFABULOUS
    TODO VISIBLE, CENTRADO Y PROFESIONAL
    ======================================== */
 
-/* CONTENEDOR PRINCIPAL - FONDO OSCURO */
+/* CONTENEDOR PRINCIPAL - FONDO AZUL MARINO CON ACENTO ROJO */
 .login-container {
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(145deg, #0a1f0a 0%, #030703 100%);
+  background: linear-gradient(145deg, #0b1e3f 0%, #172e5c 55%, #2b101b 100%);
   padding: 20px;
   position: relative;
   overflow: hidden;
@@ -24,8 +24,8 @@
   right: 0;
   bottom: 0;
   background: 
-    radial-gradient(circle at 20% 80%, rgba(0, 133, 66, 0.1) 0%, transparent 40%),
-    radial-gradient(circle at 80% 20%, rgba(199, 161, 74, 0.05) 0%, transparent 40%);
+    radial-gradient(circle at 20% 80%, rgba(29, 78, 216, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(220, 38, 38, 0.22) 0%, transparent 45%);
   pointer-events: none;
 }
 
@@ -33,7 +33,7 @@
    CAJA PRINCIPAL - CENTRADA
    ======================================== */
 .login-box {
-  background: white;
+  background: #ffffff;
   border-radius: 24px;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
   padding: 40px;
@@ -42,7 +42,8 @@
   position: relative;
   z-index: 10;
   animation: slideIn 0.5s ease;
-  border-top: 5px solid #008542;
+  border-top: 5px solid #dc2626;
+  border-bottom: 4px solid #1d4ed8;
 }
 
 @keyframes slideIn {
@@ -57,66 +58,30 @@
 }
 
 /* ========================================
-   HEADER - CON LOGO
+   HEADER - SOLO NOMBRE DE MARCA
    ======================================== */
 .login-header {
   text-align: center;
   margin-bottom: 35px;
 }
 
-/* LOGO - AHORA VISIBLE */
-.logo-container {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
-}
-
-.logo-saga {
-  width: 100px;
-  height: 100px;
-  background: linear-gradient(135deg, #008542, #00a34d);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
-}
-
-.logo-saga img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-}
-
-/* FALLBACK - CUANDO NO HAY IMAGEN */
-.logo-fallback {
-  width: 100px;
-  height: 100px;
-  background: linear-gradient(135deg, #008542, #00a34d);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 20px;
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
-}
-
-.logo-fallback span {
-  color: white;
-  font-size: 36px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
 /* TÍTULOS - VISIBLES */
 .login-header h1 {
-  color: #1a1a1a;
-  font-size: 28px;
-  font-weight: 700;
-  margin-bottom: 8px;
-  letter-spacing: -0.5px;
+  color: #0f294d;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.login-header h1::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 4px;
+  background: linear-gradient(90deg, #1d4ed8, #dc2626);
+  border-radius: 4px;
+  margin: 10px auto 0;
 }
 
 .subtitulo {
@@ -130,8 +95,8 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(0, 133, 66, 0.1);
-  color: #008542;
+  background: #eff6ff;
+  color: #1d4ed8;
   padding: 8px 18px;
   border-radius: 30px;
   font-size: 14px;
@@ -168,7 +133,7 @@
 }
 
 .form-group label i {
-  color: #008542;
+  color: #1d4ed8;
   font-size: 18px;
 }
 
@@ -195,8 +160,8 @@
 }
 
 .input-wrapper input:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -219,7 +184,7 @@
 }
 
 .input-wrapper:focus-within .input-icon {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 /* BOTÓN VER CONTRASEÑA */
@@ -241,7 +206,7 @@
 }
 
 .password-toggle:hover {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 /* ========================================
@@ -267,12 +232,12 @@
 .remember-checkbox input[type="checkbox"] {
   width: 18px;
   height: 18px;
-  accent-color: #008542;
+  accent-color: #1d4ed8;
   cursor: pointer;
 }
 
 .forgot-link {
-  color: #008542;
+  color: #dc2626;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -280,7 +245,7 @@
 }
 
 .forgot-link:hover {
-  color: #006b35;
+  color: #b91c1c;
   text-decoration: underline;
 }
 
@@ -290,7 +255,7 @@
 .btn-login {
   width: 100%;
   height: 54px;
-  background: linear-gradient(135deg, #008542, #00a34d);
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
   color: white;
   border: none;
   border-radius: 12px;
@@ -310,7 +275,7 @@
 
 .btn-login:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(0, 133, 66, 0.4);
+  box-shadow: 0 10px 25px rgba(220, 38, 38, 0.4);
 }
 
 .btn-login i {
@@ -339,7 +304,7 @@
 }
 
 .test-users h3 i {
-  color: #008542;
+  color: #1d4ed8;
   font-size: 20px;
 }
 
@@ -362,8 +327,8 @@
 }
 
 .user-card:hover {
-  border-color: #008542;
-  background: #f0fdf4;
+  border-color: #1d4ed8;
+  background: #eff6ff;
   transform: translateX(5px);
 }
 
@@ -387,7 +352,7 @@
 }
 
 .user-avatar.warehouse {
-  background: linear-gradient(135deg, #16a34a, #15803d);
+  background: linear-gradient(135deg, #1e3a8a, #0f294d);
 }
 
 .user-info {
@@ -436,14 +401,8 @@
     padding: 30px 25px;
   }
   
-  .logo-saga,
-  .logo-fallback {
-    width: 80px;
-    height: 80px;
-  }
-  
   .login-header h1 {
-    font-size: 24px;
+    font-size: 26px;
   }
   
   .options-row {

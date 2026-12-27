@@ -414,7 +414,7 @@ Stock: ${nuevoProducto.stock}
 
                       <label className="form-label">
 
-                        <i className="bi bi-tag text-success"></i>
+                        <i className="bi bi-tag"></i>
 
                         Nombre del Producto
 
@@ -441,7 +441,7 @@ Stock: ${nuevoProducto.stock}
 
                       <label className="form-label">
 
-                        <i className="bi bi-grid text-success"></i>
+                        <i className="bi bi-grid"></i>
 
                         Categoría
 
@@ -486,7 +486,7 @@ Stock: ${nuevoProducto.stock}
 
                           <label className="form-label">
 
-                            <i className="bi bi-rulers text-success"></i>
+                            <i className="bi bi-rulers"></i>
 
                             Talla
 
@@ -529,7 +529,7 @@ Stock: ${nuevoProducto.stock}
 
                           <label className="form-label">
 
-                            <i className="bi bi-palette text-success"></i>
+                            <i className="bi bi-palette"></i>
 
                             Color
 
@@ -578,7 +578,7 @@ Stock: ${nuevoProducto.stock}
 
                           <label className="form-label">
 
-                            <i className="bi bi-currency-dollar text-success"></i>
+                            <i className="bi bi-currency-dollar"></i>
 
                             Precio
 
@@ -616,7 +616,7 @@ Stock: ${nuevoProducto.stock}
 
                           <label className="form-label">
 
-                            <i className="bi bi-box text-success"></i>
+                            <i className="bi bi-box"></i>
 
                             Stock
 
@@ -645,7 +645,7 @@ Stock: ${nuevoProducto.stock}
 
                       <label className="form-label">
 
-                        <i className="bi bi-exclamation-triangle text-success"></i>
+                        <i className="bi bi-exclamation-triangle"></i>
 
                         Stock Mínimo
 

@@ -452,7 +452,7 @@ const Index = () => {
 const getCategoryColor = (categoria) => {
 
   const colores = {
-    polos: '#008542',
+    polos: '#1d4ed8',
     poleras: '#2563eb',
     buzos: '#dc2626',
     shorts: '#f59e0b',

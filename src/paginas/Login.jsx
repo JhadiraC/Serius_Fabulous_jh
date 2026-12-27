@@ -21,10 +21,6 @@ const Login = ({ onLogin }) => {
   // Recordar sesión
   const [rememberMe, setRememberMe] = useState(false);
 
-  // Actualizado
-  // Controlar error del logo
-  const [logoError, setLogoError] = useState(false);
-
 
   // =========================
   // ACTUALIZADO
@@ -168,31 +164,7 @@ const Login = ({ onLogin }) => {
         ========================= */}
         <div className="login-header">
 
-          <div className="logo-container">
-
-            {!logoError ? (
-
-              <div className="logo-saga">
-
-                <img
-                  src="../assets/logo-saga.png"
-                  alt="Saga Falabella"
-                  onError={() => setLogoError(true)}
-                />
-
-              </div>
-
-            ) : (
-
-              <div className="logo-fallback">
-                <span>S</span>
-              </div>
-
-            )}
-
-          </div>
-
-          <h1>SAGA FALABELLA</h1>
+          <h1>SeriusFabulous</h1>
 
           <p className="subtitulo">
             Sistema de Gestión de Inventario
@@ -421,7 +393,7 @@ const Login = ({ onLogin }) => {
         <div className="login-footer">
 
           <p>
-            © 2024 Saga Falabella - Sistema de Gestión de Inventario
+            © 2026 SeriusFabulous - Sistema de Gestión de Inventario
           </p>
 
         </div>

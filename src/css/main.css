@@ -1,5 +1,5 @@
 /* ========================================
-   ESTILOS GENERALES – SAGA FALABELLA
+   ESTILOS GENERALES – SERIUSFABULOUS
    ======================================== */
 
 * {
@@ -31,10 +31,11 @@ body {
    ======================================== */
 
 .header {
-    background-color: #008542; 
+    background: linear-gradient(135deg, #0f294d 0%, #1d4ed8 100%);
     color: #ffffff;
     padding: 20px 0;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 18px rgba(15, 41, 77, 0.25);
+    border-bottom: 4px solid #dc2626;
     min-height: 100px;
 }
 
@@ -48,22 +49,12 @@ body {
     width: 100%; 
 }
 
-/* LOGO Y TEXTO */
+/* MARCA Y TEXTO */
 .empresa-header {
     display: flex;
     align-items: center;
     gap: 16px;
     flex: 1;
-}
-
-.logo-empresa {
-    height: 70px;
-    width: 70px;
-    background-color: #ffffff;
-    padding: 8px;
-    border-radius: 50%;
-    object-fit: contain;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .empresa-texto {
@@ -73,9 +64,9 @@ body {
 }
 
 .header h1 {
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
     margin: 0;
     line-height: 1.2;
 }
@@ -113,14 +104,14 @@ body {
 
 .header-info-usuario .rol-usuario {
     font-size: 13px;
-    color: #d1fae5;
+    color: #dbeafe;
 }
 
 .header-info .btn {
     padding: 10px 20px;
     font-size: 13px;
     background-color: #ffffff;
-    color: #008542;
+    color: #dc2626;
     border-radius: 10px;
     font-weight: 700;
     border: none;
@@ -130,7 +121,8 @@ body {
 }
 
 .header-info .btn:hover {
-    background-color: #f3f4f6;
+    background-color: #fee2e2;
+    color: #b91c1c;
     transform: translateY(-1px);
 }
 /* ========================================
@@ -138,10 +130,10 @@ body {
    ======================================== */
 
 .nav {
-    background-color: white;
+    background-color: #ffffff;
     padding: 16px 0;
     margin-bottom: 30px;
-    border-bottom: 4px solid #008542;
+    border-bottom: 3px solid #1d4ed8;
     display: flex;
     justify-content: center;
     width: 100%;
@@ -175,12 +167,13 @@ body {
 }
 
 .nav a:hover {
-    background-color: #008542;
+    background-color: #1d4ed8;
     color: white;
 }
 
-.nav a.active {
-    background-color: #008542;
+.nav a.active,
+.nav a.activo {
+    background-color: #dc2626;
     color: white;
 }
 
@@ -198,14 +191,14 @@ body {
     transition: all 0.3s ease;
 }
 
-/* Verde corporativo */
+/* Azul corporativo */
 .btn-primary {
-    background-color: #008542;
+    background-color: #1d4ed8;
     color: white;
 }
 
 .btn-primary:hover {
-    background-color: #006b35;
+    background-color: #1e40af;
 }
 
 /* Naranja promociones */
@@ -220,7 +213,7 @@ body {
 
 /* Acciones positivas */
 .btn-success {
-    background-color: #1f9d55;
+    background-color: #2563eb;
     color: white;
 }
 
@@ -265,8 +258,8 @@ body {
 .form-group input:focus,
 .form-group select:focus {
     outline: none;
-    border-color: #008542;
-    box-shadow: 0 0 0 4px rgba(0,133,66,0.15);
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.15);
 }
 
 /* ========================================
@@ -279,7 +272,7 @@ body {
     padding: 28px;
     margin-bottom: 25px;
     box-shadow: 0 10px 40px rgba(0,0,0,0.08);
-    border-top: 6px solid #008542;
+    border-top: 6px solid #1d4ed8;
 }
 
 .card-header {
@@ -292,7 +285,11 @@ body {
 }
 
 .card-header h3 {
-    color: #008542;
+    color: #1e3a8a;
+}
+
+.card-header.text-white h3 {
+    color: #ffffff;
 }
 
 /* ========================================
@@ -309,7 +306,7 @@ body {
 }
 
 .table thead {
-    background-color: #008542;
+    background-color: #1e3a8a;
     color: white;
 }
 
@@ -320,7 +317,7 @@ body {
 }
 
 .table tbody tr:hover {
-    background-color: #e6f4ec;
+    background-color: #eff6ff;
 }
 
 /* ========================================
@@ -335,8 +332,8 @@ body {
 }
 
 .badge-success {
-    background-color: #e6f4ec;
-    color: #008542;
+    background-color: #eff6ff;
+    color: #1d4ed8;
 }
 
 .badge-warning {
@@ -360,8 +357,8 @@ body {
 }
 
 .alert-success {
-    background-color: #e6f4ec;
-    color: #008542;
+    background-color: #eff6ff;
+    color: #1d4ed8;
 }
 
 .alert-warning {
@@ -394,7 +391,7 @@ body {
     height: 150px;
     object-fit: cover;
     border-radius: 14px;
-    border: 2px dashed #008542;
+    border: 2px dashed #1d4ed8;
     background-color: white;
 }
 
@@ -425,7 +422,8 @@ body {
 }
 
 .editar-header {
-  background: linear-gradient(135deg, #008542 0%, #00a34d 100%);
+  background: linear-gradient(135deg, #0f294d 0%, #1d4ed8 100%);
+  border-bottom: 4px solid #dc2626;
   border-radius: 16px 16px 0 0;
   padding: 1.5rem 2rem;
   color: white;
@@ -498,7 +496,7 @@ body {
 }
 
 .form-label i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .form-control-moderno,
@@ -514,8 +512,8 @@ body {
 
 .form-control-moderno:focus,
 .form-select-moderno:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0,133,66,0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -540,7 +538,7 @@ body {
 }
 
 .input-group-moderno .form-control-moderno:focus {
-  border-color: #008542;
+  border-color: #1d4ed8;
 }
 
 /* Estilos para la sección de imagen */
@@ -554,8 +552,8 @@ body {
 }
 
 .imagen-card:hover {
-  border-color: #008542;
-  background: #f1f8f1;
+  border-color: #1d4ed8;
+  background: #eff6ff;
 }
 
 .imagen-header {
@@ -566,7 +564,7 @@ body {
 }
 
 .imagen-header i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .imagen-header h3 {
@@ -621,7 +619,7 @@ body {
   border-radius: 12px;
   padding: 1.25rem;
   margin-top: 1.5rem;
-  border-left: 4px solid #008542;
+  border-left: 4px solid #dc2626;
 }
 
 .info-row {
@@ -632,7 +630,7 @@ body {
 }
 
 .info-row i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .badge-estado {
@@ -644,8 +642,8 @@ body {
 }
 
 .badge-estado.disponible {
-  background: #e6f4ec;
-  color: #008542;
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
 .badge-estado.stock-bajo {
@@ -688,7 +686,7 @@ body {
 }
 
 .btn-guardar {
-  background: linear-gradient(135deg, #008542 0%, #00a34d 100%);
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
   border: none;
   color: white;
   padding: 0.75rem 2.5rem;
@@ -702,7 +700,7 @@ body {
 
 .btn-guardar:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0,133,66,0.3);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
 }
 
 .btn-guardar:disabled {
@@ -749,7 +747,8 @@ body {
 }
 
 .registrar-header {
-  background: linear-gradient(135deg, #008542 0%, #00a34d 100%);
+  background: linear-gradient(135deg, #0f294d 0%, #1d4ed8 100%);
+  border-bottom: 4px solid #dc2626;
   border-radius: 16px 16px 0 0;
   padding: 1.5rem 2rem;
   color: white;
@@ -844,7 +843,7 @@ body {
 }
 
 /* ========================================
-   DASHBOARD MODERNO - SAGA FALABELLA
+   DASHBOARD MODERNO - SERIUSFABULOUS
    ======================================== */
 
 .dashboard-container-moderno {
@@ -878,7 +877,7 @@ body {
 }
 
 .header-left h1 i {
-  color: #008542;
+  color: #dc2626;
   font-size: 32px;
 }
 
@@ -905,20 +904,20 @@ body {
 }
 
 .bienvenida i {
-  color: #008542;
+  color: #1d4ed8;
   font-size: 20px;
 }
 
 /* DEMO CARD */
 .demo-card-moderno {
-  background: linear-gradient(135deg, #0d7d45 0%, #066030 100%);
+  background: linear-gradient(135deg, #0f294d 0%, #1d4ed8 65%, #b91c1c 100%);
   border-radius: 20px;
   padding: 25px 30px;
   margin-bottom: 35px;
   display: flex;
   align-items: center;
   gap: 25px;
-  box-shadow: 0 20px 25px -5px rgba(44, 107, 2, 0.3);
+  box-shadow: 0 20px 25px -5px rgba(15, 41, 77, 0.3);
   animation: slideIn 0.6s ease;
 }
 
@@ -963,7 +962,7 @@ body {
   padding: 12px 28px;
   border-radius: 40px;
   font-weight: 700;
-  color: #056109;
+  color: #dc2626;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -1013,11 +1012,11 @@ body {
 }
 
 .kpi-card-moderno.total .kpi-icon-wrapper {
-  background: linear-gradient(135deg, #008542, #00a34d);
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
 }
 
 .kpi-card-moderno.valor .kpi-icon-wrapper {
-  background: linear-gradient(135deg, #659338, #76a24b);
+  background: linear-gradient(135deg, #0f294d, #1e40af);
 }
 
 .kpi-card-moderno.warning .kpi-icon-wrapper {
@@ -1063,14 +1062,14 @@ body {
 .kpi-trend {
   font-size: 13px;
   font-weight: 600;
-  color: #10b981;
+  color: #1d4ed8;
   display: flex;
   align-items: center;
   gap: 4px;
 }
 
 .kpi-trend.positive {
-  color: #10b981;
+  color: #1d4ed8;
 }
 
 .kpi-badge {
@@ -1129,7 +1128,7 @@ body {
 
 .header-title i {
   font-size: 22px;
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .header-title h3 {
@@ -1140,22 +1139,29 @@ body {
 }
 
 .view-all-link {
-  color: #008542;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 6px 14px;
+  border-radius: 20px;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
   display: flex;
   align-items: center;
   gap: 6px;
+  cursor: pointer;
   transition: all 0.3s ease;
 }
 
 .view-all-link:hover {
+  background: #dc2626;
+  color: #ffffff;
   gap: 10px;
 }
 
 .alerta-contador {
-  background: #008542;
+  background: #dc2626;
   color: white;
   padding: 4px 12px;
   border-radius: 20px;
@@ -1238,7 +1244,7 @@ body {
 .precio {
   display: block;
   font-weight: 700;
-  color: #008542;
+  color: #1d4ed8;
   font-size: 16px;
   margin-bottom: 4px;
 }
@@ -1251,8 +1257,8 @@ body {
 }
 
 .stock-badge.normal {
-  background: #e6f4ec;
-  color: #008542;
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
 .stock-badge.bajo {
@@ -1355,7 +1361,7 @@ body {
   display: block;
   text-align: center;
   margin-top: 15px;
-  color: #008542;
+  color: #1d4ed8;
   text-decoration: none;
   font-size: 13px;
   font-weight: 600;
@@ -1384,7 +1390,7 @@ body {
 }
 
 .section-header i {
-  color: #008542;
+  color: #1d4ed8;
   font-size: 20px;
 }
 
@@ -1431,7 +1437,7 @@ body {
 
 .categoria-cantidad {
   font-weight: 700;
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .progress-bar-moderno {
@@ -1462,7 +1468,7 @@ body {
 }
 
 .valor {
-  color: #008542;
+  color: #1d4ed8;
   font-weight: 700;
 }
 
@@ -1479,7 +1485,7 @@ body {
 }
 
 .empty-state.success i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .empty-state p {
@@ -1489,7 +1495,7 @@ body {
 .btn-empty {
   display: inline-block;
   padding: 10px 20px;
-  background: #008542;
+  background: #dc2626;
   color: white;
   text-decoration: none;
   border-radius: 40px;
@@ -1499,12 +1505,12 @@ body {
 }
 
 .btn-empty:hover {
-  background: #006b35;
+  background: #b91c1c;
   transform: translateY(-2px);
 }
 
 /* ========================================
-   LOGIN MODERNO - SAGA FALABELLA
+   LOGIN MODERNO - SERIUSFABULOUS
    ======================================== */
 
 .login-container-moderno {
@@ -1512,7 +1518,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(145deg, #0a1f0a 0%, #030703 100%);
+  background: linear-gradient(145deg, #0b1e3f 0%, #172e5c 55%, #2b101b 100%);
   padding: 20px;
   position: relative;
   overflow: hidden;
@@ -1528,47 +1534,8 @@ body {
   position: relative;
   z-index: 10;
   animation: slideIn 0.6s ease;
-  border-top: 5px solid #008542;
-}
-
-.logo-wrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
-}
-
-.logo-saga {
-  width: 100px;
-  height: 100px;
-  background: linear-gradient(135deg, #008542, #00a34d);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
-}
-
-.logo-saga img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-}
-
-.logo-fallback {
-  width: 100px;
-  height: 100px;
-  background: linear-gradient(135deg, #008542, #00a34d);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 20px;
-  color: white;
-  font-size: 36px;
-  font-weight: 700;
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
+  border-top: 5px solid #dc2626;
+  border-bottom: 4px solid #1d4ed8;
 }
 
 .login-header-moderno {
@@ -1577,9 +1544,9 @@ body {
 }
 
 .login-header-moderno h1 {
-  color: #0f172a;
-  font-size: 28px;
-  font-weight: 700;
+  color: #0f294d;
+  font-size: 32px;
+  font-weight: 800;
   margin-bottom: 8px;
 }
 
@@ -1593,8 +1560,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(0, 133, 66, 0.1);
-  color: #008542;
+  background: #eff6ff;
+  color: #1d4ed8;
   padding: 8px 18px;
   border-radius: 30px;
   font-size: 14px;
@@ -1618,7 +1585,7 @@ body {
 }
 
 .campo label i {
-  color: #008542;
+  color: #1d4ed8;
   font-size: 16px;
 }
 
@@ -1643,8 +1610,8 @@ body {
 }
 
 .input-contenedor input:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -1664,7 +1631,7 @@ body {
 }
 
 .input-contenedor:focus-within .icono-izquierdo {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .btn-ver-password {
@@ -1685,7 +1652,7 @@ body {
 }
 
 .btn-ver-password:hover {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .opciones-row {
@@ -1708,12 +1675,12 @@ body {
 .remember-checkbox input[type="checkbox"] {
   width: 18px;
   height: 18px;
-  accent-color: #008542;
+  accent-color: #1d4ed8;
   cursor: pointer;
 }
 
 .forgot-link {
-  color: #008542;
+  color: #dc2626;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -1721,14 +1688,14 @@ body {
 }
 
 .forgot-link:hover {
-  color: #006b35;
+  color: #b91c1c;
   text-decoration: underline;
 }
 
 .btn-login-moderno {
   width: 100%;
   height: 54px;
-  background: linear-gradient(135deg, #008542, #00a34d);
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
   color: white;
   border: none;
   border-radius: 14px;
@@ -1748,7 +1715,7 @@ body {
 
 .btn-login-moderno:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(0, 133, 66, 0.4);
+  box-shadow: 0 10px 25px rgba(220, 38, 38, 0.4);
 }
 
 /* ========================================
@@ -1795,8 +1762,8 @@ body {
 }
 
 .busqueda-wrapper input:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -1829,8 +1796,8 @@ body {
 }
 
 .select-wrapper select:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -1846,7 +1813,7 @@ body {
 }
 
 .btn-registrar-moderno {
-  background: linear-gradient(135deg, #008542, #00a34d);
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
   color: white;
   border: none;
   padding: 12px 24px;
@@ -1862,7 +1829,7 @@ body {
 
 .btn-registrar-moderno:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
 }
 
 .contador-moderno {
@@ -1873,7 +1840,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-left: 6px solid #008542;
+  border-left: 6px solid #1d4ed8;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }
 
@@ -1885,8 +1852,8 @@ body {
 
 .contador-total i {
   font-size: 24px;
-  color: #008542;
-  background: rgba(0, 133, 66, 0.1);
+  color: #1d4ed8;
+  background: rgba(29, 78, 216, 0.1);
   padding: 12px;
   border-radius: 12px;
 }
@@ -1919,7 +1886,7 @@ body {
 }
 
 .contador-filtro strong {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 /* ========================================
@@ -2019,14 +1986,8 @@ body {
     padding: 30px 25px;
   }
   
-  .logo-saga,
-  .logo-fallback {
-    width: 80px;
-    height: 80px;
-  }
-  
   .login-header-moderno h1 {
-    font-size: 24px;
+    font-size: 26px;
   }
 }
 
@@ -2097,8 +2058,8 @@ body {
   gap: 12px;
 }
 
-.header-left h1 i {
-  color: #008542;
+.productos-header .header-left h1 i {
+  color: #dc2626;
   font-size: 32px;
 }
 
@@ -2122,11 +2083,11 @@ body {
 }
 
 .stats-badge i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .btn-registrar-header {
-  background: linear-gradient(135deg, #008542, #00a34d);
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
   color: white;
   border: none;
   padding: 12px 24px;
@@ -2143,7 +2104,7 @@ body {
 
 .btn-registrar-header:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 133, 66, 0.3);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
 }
 
 /* FILTROS */
@@ -2179,7 +2140,7 @@ body {
 }
 
 .filtro-label i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .input-contenedor-filtro,
@@ -2211,8 +2172,8 @@ body {
 }
 
 .filtro-input:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -2279,8 +2240,8 @@ body {
 }
 
 .filtro-select:focus {
-  border-color: #008542;
-  box-shadow: 0 0 0 4px rgba(0, 133, 66, 0.1);
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
   outline: none;
 }
 
@@ -2295,7 +2256,7 @@ body {
 }
 
 .resultados-info i {
-  color: #008542;
+  color: #1d4ed8;
 }
 
 .limpiar-filtros {
@@ -2426,8 +2387,8 @@ body {
 }
 
 .categoria-polos {
-  background: #e6f4ec;
-  color: #008542;
+  background: #dbeafe;
+  color: #1e3a8a;
 }
 
 .categoria-poleras {
@@ -2478,7 +2439,7 @@ body {
 /* PRECIO */
 .precio-valor {
   font-weight: 700;
-  color: #008542;
+  color: #1d4ed8;
   font-size: 16px;
 }
 
@@ -2520,8 +2481,8 @@ body {
 }
 
 .badge-estado.badge-success {
-  background: #e6f4ec;
-  color: #008542;
+  background: #eff6ff;
+  color: #1d4ed8;
 }
 
 .badge-estado.badge-warning {
@@ -2599,7 +2560,7 @@ body {
 }
 
 .btn-empty {
-  background: #008542;
+  background: #dc2626;
   color: white;
   border: none;
   padding: 12px 24px;
@@ -2610,7 +2571,7 @@ body {
 }
 
 .btn-empty:hover {
-  background: #006b35;
+  background: #b91c1c;
   transform: translateY(-2px);
 }
 
